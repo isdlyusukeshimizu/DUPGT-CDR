@@ -1,5 +1,5 @@
 # DUPGT-CDR: Deep User Preference Gating Transfer for Cross-domain Recommendation
-This repository is the official implementation of "DUPGT-CDR: Deep User Preference Gating Transfer for Cross-domain Recommendation," a manuscript currently being submitted to IEEE Access.
+This repository is the official implementation of the IEEE Access paper "DUPGT-CDR: Deep User Preference Gating Transfer for Cross-domain Recommendation."
 
 ## Related Work
 CMF: [Relational Learning via Collective Matrix Factorization Categories and Subject Descriptors (KDD 2008)](https://dl.acm.org/doi/pdf/10.1145/1401890.1401969?casa_token=S9kvmlp1bxEAAAAA:v96uHthvspO1ahgCZ1htH8sGl2voMvREqwXVYGf3X4WbvYXaD7tX1OsfXhx4k126HSOOtsbcbf9q)
