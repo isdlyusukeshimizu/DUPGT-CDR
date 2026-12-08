@@ -3,10 +3,6 @@ This repository is the official implementation of "DUPGT-CDR: Deep User Preferen
 
 Access the full paper: [DOI: 10.1109/ACCESS.2026.3664871](https://doi.org/10.1109/ACCESS.2026.3664871)
 
-## Projects built on DUPGT-CDR
-
-**[Shelf to Screen](https://github.com/Jrap-bit/transfer-aware-dupgt)** — Parjanya Pandey's data mining project at BITS Pilani uses a reader's book ratings to predict their movie ratings. It extends DUPGT-CDR with a text-based correction to the transfer gate, an LLM that supplies training preferences, and a fallback to the movie's average rating when transfer is uncertain. [Project description](https://github.com/Jrap-bit/portfolio/blob/ffae7455e8436546a83d25cac3cd54e32cc8ed1a/src/app/portfolio/projects.tsx#L91-L102) · [Books-to-movies experiment report](https://github.com/Jrap-bit/transfer-aware-dupgt/blob/aab515dd56cd0f7808e2ade38f4105de94315582/outputs/amazon2023/full_seed2020/progress_report.md)
-
 ## Media coverage and research mentions
 
 | Date | Outlet | Coverage |
